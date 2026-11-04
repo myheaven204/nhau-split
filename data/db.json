@@ -20,6 +20,17 @@
   ],
   "sessions": [
     {
+      "id": "218102e5-c5ce-4d43-bb8a-aba8ee8ab8bc",
+      "date": "2026-10-23",
+      "note": "Nhậu Nhà",
+      "totalAmount": 300000,
+      "participants": [
+        "Hải"
+      ],
+      "perPerson": 300000,
+      "createdAt": "2026-11-04T09:07:05.491Z"
+    },
+    {
       "id": "e04e594b-5be8-457c-bfe1-cfcbe5871b4e",
       "date": "2026-10-05",
       "note": "Bò Gia Lai",
