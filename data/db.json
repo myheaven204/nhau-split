@@ -20,6 +20,17 @@
   ],
   "sessions": [
     {
+      "id": "6a921a2f-18ae-46cf-9e7e-269fd94483bb",
+      "date": "2026-12-04",
+      "note": "Buổi nhậu",
+      "totalAmount": 300000,
+      "participants": [
+        "Hải"
+      ],
+      "perPerson": 300000,
+      "createdAt": "2026-12-04T06:05:40.280Z"
+    },
+    {
       "id": "218102e5-c5ce-4d43-bb8a-aba8ee8ab8bc",
       "date": "2026-10-23",
       "note": "Nhậu Nhà",
